@@ -1,0 +1,6 @@
+DATOS DEL ESTUDIANTE
+Nombres y Apellidos: Luis Perez
+Cédula de Identidad: 30.838.332
+Extensión Universitaria: Barinas TAC Agustin Codazzi
+Curso: Programación IV
+Fecha: 29/11/2025
