@@ -14,7 +14,7 @@ Route::post('/products', [ProductController::class, 'store'])->name('products.st
 Route::get('/products', [ProductController::class, 'index'])->name('products.index');
 Route::resource('categories', CategoryController::class);
 
-// Ruta para probar el scope de precio mínimo Ultima Actualizacion Ejercicio 6
+// Ruta para probar el scope de precio mínimo Ultima Actualizacion Ejercicio 7
 Route::get('/products/precio-minimo/{precio}', function ($precio) {
     $products = \App\Models\Product::precioMinimo($precio)->get();
     

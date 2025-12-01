@@ -23,11 +23,15 @@ class ProductController extends Controller
             'stock' => 'required|integer|min:0'
         ]);
 
+        $productData = $request->all();
+        $productData['status'] = 'activo';
+
         Product::create($request->all());
 
         return redirect('/products/create')
             ->with('success', 'Producto creado exitosamente!');
     }
+    
 
     // Mantener los otros métodos
     public function index()

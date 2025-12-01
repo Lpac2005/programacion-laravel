@@ -14,7 +14,8 @@ class Product extends Model
         'descripcion', 
         'precio',
         'stock',
-        'category_id'
+        'category_id',
+        'status'
     ];
 
     // Relación many-to-one con categories
