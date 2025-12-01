@@ -4,9 +4,6 @@ use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\ProductController;
 use App\Http\Controllers\CategoryController;
 
-Route::get('/', function () {
-    return view('welcome');
-});
 
 // Rutas Ultima actualizacion ejercicio 5
 Route::get('/products/create', [ProductController::class, 'create'])->name('products.create');
@@ -24,3 +21,5 @@ Route::get('/products/precio-minimo/{precio}', function ($precio) {
         'products' => $products
     ]);
 });
+// para probar ruta del api ultima actualizacion ejercicio 9
+Route::get('/api/products/activos', [ProductController::class, 'apiActivos']);

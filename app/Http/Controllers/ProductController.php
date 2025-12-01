@@ -49,4 +49,16 @@ class ProductController extends Controller
     {
         return "Método destroy - Eliminar producto";
     }
+    
+    public function apiActivos()
+    {
+        $products = Product::activos()->with('category')->get();
+        
+        return response()->json([
+            'success' => true,
+            'message' => 'Productos activos obtenidos correctamente',
+            'data' => $products,
+            'total' => $products->count()
+        ]);
+    }
 }
