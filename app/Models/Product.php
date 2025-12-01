@@ -1,5 +1,7 @@
 <?php
+
 namespace App\Models;
+
 use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Database\Eloquent\Model;
 
@@ -11,6 +13,13 @@ class Product extends Model
         'nombre',
         'descripcion', 
         'precio',
-        'stock'
+        'stock',
+        'category_id'
     ];
+
+    // Relación many-to-one con categories
+    public function category()
+    {
+        return $this->belongsTo(Category::class);
+    }
 }
