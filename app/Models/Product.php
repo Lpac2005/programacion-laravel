@@ -22,4 +22,16 @@ class Product extends Model
     {
         return $this->belongsTo(Category::class);
     }
+
+    // Scope para filtrar por precio mínimo
+    public function scopePrecioMinimo($query, $precioMinimo)
+    {
+        return $query->where('precio', '>=', $precioMinimo);
+    }
+
+    // Scope para productos activos (prepara para ejercicio 8)
+    public function scopeActivos($query)
+    {
+        return $query->where('status', 'activo');
+    }
 }
