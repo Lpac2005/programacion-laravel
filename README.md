@@ -101,3 +101,13 @@
    ```bash
    git clone https://github.com/Lpac2005/programacion-laravel .GIT
    cd programacion-laravel
+
+### Verificacion del Programa
+
+
+Verificación	
+Ej. 4	http://127.0.0.1:8000/products/create	-- Formulario funcional para productos
+Ej. 6	http://127.0.0.1:8000/categories       -- CRUD completo de categorías
+Ej. 7	http://127.0.0.1:8000/products/precio-minimo/50	
+Ej. 9	http://127.0.0.1:8000/api/products/activos	
+Ej. 10	Terminal: php artisan tinker → Product::count()
